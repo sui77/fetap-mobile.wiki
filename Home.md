@@ -1,1 +1,3 @@
-Welcome to the fetap611-sim800 wiki!
+[[/img/fetap611.jpg|alt=FeTAp 611]]
+
+[[/img/fetap611_inside.jpg|alt=FeTAp 611]]
