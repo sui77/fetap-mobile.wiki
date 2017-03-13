@@ -71,3 +71,16 @@ Stop playing:
     AT+SIMTONE=0
 
 ### AT+CALS - Ringtone
+    AT+CALS=<n>[,<switch>] 
+| Parameter| Values | Description
+| ------ | ------ | ------ |
+| n | 0,19 | Ringtone # |
+| switch | 0,1 | 1=play, 0=stop playing |
+
+Play ringtone #4:
+
+    AT+CALS=4,1
+
+Stop playing:
+
+    AT+CALS=4,0
