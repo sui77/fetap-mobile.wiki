@@ -6,3 +6,8 @@
 * [Battery](HW_Battery)
 * [Step-up Converter](HW_StepUp)
 * [H-Bridge](HW_HBridge)
+
+### Software
+* [Rotary Dial](SW_Rotary)
+* [Ringer](SW_Ringer)
+* [sim800 Commands](SW_ATCommands)
