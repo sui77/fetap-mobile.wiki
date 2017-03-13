@@ -84,3 +84,16 @@ Play ringtone #4:
 Stop playing:
 
     AT+CALS=4,0
+
+# Typical responses
+| Response | Description |
+| -------- | ------------ |
+| OK | Acknowledges execution of a Command |
+| CONNECT | A connection has been established; the DCE is moving from Command state to online data state |
+| RING | The DCE has detected an incoming call signal from network  |
+| NO CARRIER | The connection has been terminated or the attempt to establish a connection failed |
+| ERROR | Command not recognized, Command line maximum length exceeded, parameter value invalid, or other problem with processing the Command line |
+| NO DIALTONE | No dial tone detected  |
+| BUSY | Engaged (busy) signal detected  |
+| NO ANSWER | "@" (Wait for Quiet Answer) dial modifier was used, but remote ringing followed by five seconds of silence was not detected before expiration of the connection timer (S7)  |
+| PROCEEDING | An AT command is being processed |
