@@ -40,7 +40,7 @@ Turn ringer off:
 | ------ | ------ | ------ |
 | mode | 0,1 | 1=play, 0=stop playing |
 | tone | 1..8, 16..20 |1 Dial Tone, 2 Called Subscriber Busy, 3 Congestion, 4 Radio Path Acknowledge, 5 Radio Path Not  available / Call Dropped, 6 Error / Special information, 7 Call Waiting Tone, 8 Ringing Tone, 16 General Beep, 17 Positive Acknowledgement Tone, 18 Negative Acknowledgement or Error Tone, 19 Indian Dial Tone, 20 American Dial Tone |
-| duration | 10..15300000 | duration in ms |
+| duration | 10..15300000 | milliseconds |
 
 Play dial tone:
 
@@ -53,4 +53,21 @@ Stop playing:
 
 ### AT+SIMTONE - Play user defined tones
     AT+SIMTONE=<mode>,<frequency>,<periodOn>,<periodOff>[,<duration>] 
+
+| Parameter| Values | Description
+| ------ | ------ | ------ |
+| mode | 0,1 | 1=play, 0=stop playing |
+| frequency | 20..20000 | Hz |
+| periodOn | 200..25500 | milliseconds, must be multiple of 100 |
+| periodOff | 0..25500 | milliseconds, must be multiple of 100 |
+| duration | 10..500000 | milliseconds |
+
+Play a 425Hz tone for 500ms, pause for 500ms, repeat for 5 minutes (this is almost a german "busy" tone, which should be actually 480ms but good enough since we can only play multiples of 100):
+    
+    AT+SIMTONE=1,425,500,500,300000
+
+Stop playing:
+
+    AT+SIMTONE=0
+
 ### AT+CALS - Ringtone
