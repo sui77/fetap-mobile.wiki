@@ -87,7 +87,7 @@ Stop playing:
 
 ### Battery status
     
-    AT+VTS
+    AT+CBC
 
 Response: [0=not charging,1=charging,2=charging finished],0..100%,Voltage in mV
 
