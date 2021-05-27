@@ -85,6 +85,12 @@ Stop playing:
 
     AT+CALS=4,0
 
+### Battery status
+    
+    AT+VTS
+
+Response: [0=not charging,1=charging,2=charging finished],0..100%,Voltage in mV
+
 # Typical responses
 | Response | Description |
 | -------- | ------------ |
